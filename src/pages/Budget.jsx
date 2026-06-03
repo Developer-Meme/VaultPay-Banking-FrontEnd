@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { AlertTriangle, TrendingUp, Sparkles } from 'lucide-react';
+import { AlertTriangle, TrendingUp, Lightbulb } from 'lucide-react';
 import { budgetCategories } from '@/lib/mockData';
 import PageHeader from '@/components/shared/PageHeader';
 import { Progress } from '@/components/ui/progress';
@@ -101,17 +101,22 @@ export default function Budget() {
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.4 }}
-        className="mt-8 rounded-2xl bg-gradient-to-r from-primary/10 to-accent/10 border border-primary/20 p-6"
+        className="mt-8 rounded-2xl border border-amber-500/25 bg-gradient-to-r from-amber-500/10 via-orange-500/5 to-amber-500/10 p-6"
       >
         <div className="flex items-start gap-4">
-          <div className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center shrink-0">
-            <Sparkles className="w-5 h-5 text-primary" />
+          <div className="w-11 h-11 rounded-xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center shrink-0">
+            <Lightbulb className="w-5 h-5 text-amber-400" />
           </div>
-          <div>
-            <h4 className="text-sm font-bold mb-1">Smart Savings Tip</h4>
+          <div className="flex-1">
+            <div className="flex items-center gap-2 mb-1.5">
+              <h4 className="text-sm font-bold">Smart Savings Tip</h4>
+              <span className="text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-400 border border-amber-500/25">AI Insight</span>
+            </div>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              Based on your spending patterns, you could save an additional <span className="font-semibold text-success">KSh 320/month</span> by
-              reducing entertainment spending and switching to a more affordable streaming plan. Your savings rate would increase to 38%.
+              Based on your spending patterns, you could save an additional{' '}
+              <span className="font-semibold text-emerald-400">KSh 320/month</span> by reducing entertainment
+              spending and switching to a more affordable streaming plan. Your savings rate would increase to{' '}
+              <span className="font-semibold text-amber-400">38%</span>.
             </p>
           </div>
         </div>

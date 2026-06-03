@@ -94,9 +94,7 @@ export default function Transactions() {
                   >
                     <td className="px-6 py-4">
                       <div className="flex items-center gap-3">
-                        <div className="w-10 h-10 rounded-xl bg-muted flex items-center justify-center text-lg shrink-0">
-                          {tx.icon}
-                        </div>
+                        <TransactionIcon iconKey={tx.icon} />
                         <div>
                           <p className="text-sm font-medium">{tx.name}</p>
                           <p className="text-xs text-muted-foreground sm:hidden">{tx.category}</p>

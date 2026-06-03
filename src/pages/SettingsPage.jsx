@@ -9,10 +9,10 @@ import { Separator } from '@/components/ui/separator';
 
 export default function SettingsPage() {
   return (
-    <div>
+    <div className="max-w-2xl mx-auto">
       <PageHeader title="Settings" subtitle="Manage your account preferences" />
 
-      <div className="max-w-2xl space-y-6">
+      <div className="space-y-6">
         {/* Profile Section */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -130,7 +130,7 @@ export default function SettingsPage() {
           </div>
         </motion.div>
 
-        {/* Developer Info */}
+        {/* About */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
